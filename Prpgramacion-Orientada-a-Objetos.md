@@ -1,5 +1,3 @@
-# Programacion Orientada a Objetos:
-
 ## 1)¿Qué es la programación orientada a objetos?
 
 La programación Orientada a objetos se define como un paradigma de la programación, una manera de programar específica, donde se organiza el código en unidades denominadas clases, de las cuales se crean objetos que se relacionan entre sí para conseguir los objetivos de las aplicaciones.
